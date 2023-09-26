@@ -1,3 +1,1 @@
-Welcome to the edu wiki!
-
-ㅋㅋㅋ
+개발한 것을 관리하는 걸 기록하는 문서
